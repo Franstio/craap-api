@@ -1,0 +1,437 @@
+{
+  "meta": {
+    "name": "CRAAP evaluation questions",
+    "language": "id",
+    "total_questions": 15,
+    "scoring": "Answer a = 1, answer b = 0.5, answer c = 0"
+  },
+  "dimensions": [
+    {
+      "key": "currency",
+      "label": "Currency",
+      "label_id": "Kebaruan",
+      "question_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "relevance",
+      "label": "Relevance",
+      "label_id": "Relevansi",
+      "question_ids": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "authority",
+      "label": "Authority",
+      "label_id": "Otoritas",
+      "question_ids": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "key": "accuracy",
+      "label": "Accuracy",
+      "label_id": "Akurasi",
+      "question_ids": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "key": "purpose",
+      "label": "Purpose",
+      "label_id": "Tujuan",
+      "question_ids": [
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "dimension": "currency",
+      "position_in_dimension": 1,
+      "dimension_total": 3,
+      "question": "Apakah tanggal publikasi artikel dicantumkan dengan jelas?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, tanggal terbit tertera jelas",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, tanggal ada tetapi tidak lengkap atau sulit ditemukan",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, tidak ada tanggal sama sekali",
+          "value": 0
+        }
+      ],
+      "tip": "Tanggal terbit membantu menilai apakah informasi masih relevan. Hoaks sering menyebarkan ulang berita lama tanpa tanggal agar tampak baru."
+    },
+    {
+      "id": 2,
+      "dimension": "currency",
+      "position_in_dimension": 2,
+      "dimension_total": 3,
+      "question": "Apakah informasinya masih berlaku saat ini?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, terbit atau diperbarui baru-baru ini dan masih sesuai kondisi terkini",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, sebagian data tampak sudah lama",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, informasinya sudah usang atau sudah dibantah",
+          "value": 0
+        }
+      ],
+      "tip": "Data kesehatan, hukum, dan harga cepat berubah. Bandingkan dengan sumber resmi terbaru sebelum mempercayai atau membagikannya."
+    },
+    {
+      "id": 3,
+      "dimension": "currency",
+      "position_in_dimension": 3,
+      "dimension_total": 3,
+      "question": "Apakah tautan dan rujukan di dalam artikel masih aktif dan baru?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, tautan berfungsi dan rujukannya baru",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, sebagian tautan mati atau rujukannya lama",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, tautan mati atau tidak ada rujukan sama sekali",
+          "value": 0
+        }
+      ],
+      "tip": "Klik beberapa tautan di artikel. Tautan mati, atau rujukan yang jauh lebih tua dari artikelnya, adalah tanda peringatan."
+    },
+    {
+      "id": 4,
+      "dimension": "relevance",
+      "position_in_dimension": 1,
+      "dimension_total": 3,
+      "question": "Apakah isi artikel menjawab topik atau kebutuhan informasi Anda?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, langsung menjawab kebutuhan saya",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, hanya menyinggung sebagian topik",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, jauh dari topik yang saya cari",
+          "value": 0
+        }
+      ],
+      "tip": "Tentukan dulu apa yang Anda cari, lalu cek apakah artikel benar-benar menjawabnya. Judul yang menarik belum tentu isinya sesuai."
+    },
+    {
+      "id": 5,
+      "dimension": "relevance",
+      "position_in_dimension": 2,
+      "dimension_total": 3,
+      "question": "Apakah kedalaman informasinya sesuai, tidak terlalu dangkal atau terlalu teknis?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, kedalamannya pas",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, agak dangkal atau agak terlalu rumit",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, terlalu dangkal atau tidak bisa dipahami",
+          "value": 0
+        }
+      ],
+      "tip": "Artikel yang terlalu dangkal sering hanya mengulang klaim. Artikel yang terlalu teknis mungkin ditujukan bagi ahli, bukan pembaca umum."
+    },
+    {
+      "id": 6,
+      "dimension": "relevance",
+      "position_in_dimension": 3,
+      "dimension_total": 3,
+      "question": "Apakah artikel ditujukan untuk pembaca seperti Anda?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, bahasa dan konteksnya sesuai dengan audiens saya",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, sebagian cocok",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, jelas ditujukan untuk audiens lain",
+          "value": 0
+        }
+      ],
+      "tip": "Bahasa dan konteks memberi petunjuk siapa target pembacanya. Informasi untuk audiens lain bisa menyesatkan bila diterapkan begitu saja."
+    },
+    {
+      "id": 7,
+      "dimension": "authority",
+      "position_in_dimension": 1,
+      "dimension_total": 3,
+      "question": "Apakah penerbit atau situsnya jelas dan dapat ditelusuri (Tentang Kami, redaksi, kontak)?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, profil dan kontak redaksi lengkap",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, ada halaman profil tetapi informasinya minim",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, tidak ada informasi penerbit",
+          "value": 0
+        }
+      ],
+      "tip": "Buka halaman Tentang Kami, susunan redaksi, dan kontak. Situs yang sah biasanya terbuka soal siapa pengelolanya."
+    },
+    {
+      "id": 8,
+      "dimension": "authority",
+      "position_in_dimension": 2,
+      "dimension_total": 3,
+      "question": "Apakah penulis atau penerbit artikel dicantumkan dengan jelas beserta kualifikasinya?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, nama dan kualifikasi penulis jelas",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, nama ada tetapi kualifikasi tidak jelas",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, tanpa nama atau hanya “Admin”",
+          "value": 0
+        }
+      ],
+      "tip": "Cari nama penulis, profil, dan rekam jejaknya. Artikel tanpa penulis yang bisa ditelusuri patut dicurigai, terutama untuk isu kesehatan dan keuangan."
+    },
+    {
+      "id": 9,
+      "dimension": "authority",
+      "position_in_dimension": 3,
+      "dimension_total": 3,
+      "question": "Apakah penulis atau penerbit punya rekam jejak yang bisa dipercaya di bidang ini?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, dikenal atau terverifikasi di bidangnya",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, rekam jejaknya sulit dipastikan",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, tidak ada rekam jejak, atau pernah menyebar hoaks",
+          "value": 0
+        }
+      ],
+      "tip": "Cari nama penulis atau penerbit di mesin pencari. Lihat apakah pernah dikoreksi, dibantah, atau masuk daftar pemeriksa fakta."
+    },
+    {
+      "id": 10,
+      "dimension": "accuracy",
+      "position_in_dimension": 1,
+      "dimension_total": 3,
+      "question": "Apakah klaim utama didukung bukti, data, atau sumber primer?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, bukti dan sumbernya jelas",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, hanya sebagian klaim yang berbukti",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, klaim tanpa bukti",
+          "value": 0
+        }
+      ],
+      "tip": "Klaim yang kuat butuh bukti yang kuat. Cari data, penelitian, atau dokumen resmi yang disebut, bukan sekadar tangkapan layar atau “katanya”."
+    },
+    {
+      "id": 11,
+      "dimension": "accuracy",
+      "position_in_dimension": 2,
+      "dimension_total": 3,
+      "question": "Apakah informasinya sama dengan yang dilaporkan sumber tepercaya lain?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, saya menemukan sumber lain yang menguatkan",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, hanya sebagian yang cocok",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, tidak ada yang menguatkan atau malah bertentangan",
+          "value": 0
+        }
+      ],
+      "tip": "Cocokkan klaim utama dengan minimal dua sumber independen. Jika hanya satu situs yang memberitakannya, berhati-hatilah."
+    },
+    {
+      "id": 12,
+      "dimension": "accuracy",
+      "position_in_dimension": 3,
+      "dimension_total": 3,
+      "question": "Apakah artikel bebas dari kesalahan ejaan, tata bahasa, dan data yang janggal?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, rapi dan konsisten",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, ada beberapa kesalahan",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, banyak kesalahan atau angka yang tidak masuk akal",
+          "value": 0
+        }
+      ],
+      "tip": "Banyak salah ketik dan angka janggal menandakan artikel tidak disunting. Ini bukan bukti hoaks, tetapi tanda kualitas yang rendah."
+    },
+    {
+      "id": 13,
+      "dimension": "purpose",
+      "position_in_dimension": 1,
+      "dimension_total": 3,
+      "question": "Apakah tujuan artikel jelas, yaitu menginformasikan atau mendidik, bukan menjual atau memengaruhi?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, tujuannya informatif dan objektif",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, ada unsur promosi atau opini yang kuat",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, tujuan utamanya menjual atau propaganda",
+          "value": 0
+        }
+      ],
+      "tip": "Tanyakan siapa yang diuntungkan jika Anda percaya. Tujuan menjual, mengajak, atau menggiring opini memengaruhi isi artikel."
+    },
+    {
+      "id": 14,
+      "dimension": "purpose",
+      "position_in_dimension": 2,
+      "dimension_total": 3,
+      "question": "Apakah artikel bebas dari judul provokatif dan bahasa yang memancing emosi?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, judul dan bahasanya netral",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, judulnya agak berlebihan",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, judulnya sensasional atau memancing marah dan takut",
+          "value": 0
+        }
+      ],
+      "tip": "Huruf kapital semua, tanda seru berlebihan, atau kata seperti “heboh” dan “viral” dirancang untuk memancing klik, bukan memberi informasi."
+    },
+    {
+      "id": 15,
+      "dimension": "purpose",
+      "position_in_dimension": 3,
+      "dimension_total": 3,
+      "question": "Apakah sudut pandang berimbang dan iklan atau sponsor dinyatakan terbuka?",
+      "answers": [
+        {
+          "id": "a",
+          "label": "Ya, berimbang dan transparan",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Sebagian, cenderung memihak atau sponsor kurang jelas",
+          "value": 0.5
+        },
+        {
+          "id": "c",
+          "label": "Tidak, sepihak atau iklan tersamar sebagai berita",
+          "value": 0
+        }
+      ],
+      "tip": "Artikel tepercaya menampilkan sudut pandang lain dan menandai iklan atau konten bersponsor dengan jelas."
+    }
+  ]
+}
