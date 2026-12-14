@@ -7,7 +7,8 @@ final class UrlInspector
     private const MAX_REDIRECTS = 5;
     private const SUSPICIOUS_TLDS = ['xyz','top','click','tk','ml','ga','cf','gq','icu','buzz','work','rest','cyou','monster','sbs'];
 
-    public function __construct(private WhoisClient $whois) {}
+    // public function __construct(private WhoisClient $whois) {}
+    public function __construct(private RDAPClient|WhoisClient $whois) {}
 
     public function inspect(string $raw): array
     {
@@ -326,7 +327,7 @@ final class UrlInspector
             ['key' => 'https',            'label' => 'HTTPS',                'value' => $https['label'],  'level' => $lvl($https['active'], $https['status'] === 'unreachable')],
             ['key' => 'ssl',              'label' => 'Sertifikat SSL/TLS',   'value' => $ssl['label'],    'level' => $lvl($ssl['valid'], $ssl['status'] === 'unreachable')],
             ['key' => 'domain_structure', 'label' => 'Struktur domain',      'value' => $domain['label'], 'level' => $lvl($domain['status'] === 'ok', $domain['status'] === 'review')],
-            ['key' => 'whois',            'label' => 'WHOIS',                'value' => $whoisText,       'level' => $lvl($whois['status'] === 'registered' && !$whois['flags'], in_array($whois['status'], ['registered', 'unavailable', 'unknown', 'not_applicable'], true))],
+            ['key' => 'whois',            'label' => 'Registrasi Domain (RDAP)',                'value' => $whoisText,       'level' => $lvl($whois['status'] === 'registered' && !$whois['flags'], in_array($whois['status'], ['registered', 'unavailable', 'unknown', 'not_applicable'], true))],
         ];
     }
 }
