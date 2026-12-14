@@ -97,7 +97,8 @@ try {
 
         set_time_limit(45);
         // The submitted URL is used only for this request and is never logged or stored.
-        ok((new UrlInspector(new WhoisClient()))->inspect($url));
+        // ok((new UrlInspector(new WhoisClient()))->inspect($url));
+        ok((new UrlInspector(new RDAPClient()))->inspect($url));
     }
 
     fail(404, 'not_found', 'Endpoint tidak ditemukan.');
